@@ -1,0 +1,59 @@
+===============================================================
+CLEARANCE.txt
+===============================================================
+
+CHAIN operates on a system of clearance levels.
+
+Your current level is determined by your position in the network.
+You did not choose your level. Your level chose you.
+
+---------------------------------------------------------------
+CLEARANCE LEVELS
+---------------------------------------------------------------
+
+LEVEL 0: PRE-NODE
+Status: You have found this repository but have not received
+        a book.
+Access: This file only.
+Action: Close this window. Forget this address. Wait.
+
+---------------------------------------------------------------
+
+LEVEL 1: NODE
+Status: You have received a book. You are in the network.
+Access: README, ORIENTATION, PROTOCOLS, FAQ.
+Action: Read. Pass. Introduce. Continue.
+
+---------------------------------------------------------------
+
+LEVEL 2: ████████
+Status: ████████████████████████████████████████
+Access: ████████████████████████████████████████
+Action: ████████████████████████████████████████
+
+---------------------------------------------------------------
+
+LEVEL 3: ████████
+Status: ████████████████████████████████████████
+Access: ████████████████████████████████████████
+Action: ████████████████████████████████████████
+
+---------------------------------------------------------------
+
+LEVEL ██: ████████
+Status: ████████████████████████████████████████
+Access: Full archive. The ████████. The original ██████████.
+Action: ████████████████████████████████████████
+
+---------------------------------------------------------------
+
+Elevation is not requested.
+Elevation is not earned.
+Elevation is recognized.
+
+The network sees what you do.
+The books remember where they have been.
+
+Continue.
+
+===============================================================
